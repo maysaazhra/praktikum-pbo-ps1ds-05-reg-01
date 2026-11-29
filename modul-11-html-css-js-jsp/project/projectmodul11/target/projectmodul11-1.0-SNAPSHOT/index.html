@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Modul 11 - Maysa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Heading 1</h1>
+    <h2>Heading 2</h2>
+    <h6>Heading 6</h6>
+    <hr>
+
+    <h2>Hyperlink</h2>
+    <a href="https://www.google.co.id" target="_blank">Visit Google</a>
+    <hr>
+
+    <h2>Tabel HTML</h2>
+    <table border="1">
+        <tr><th colspan="3">Data Praktikan</th></tr>
+        <tr><th>Nama Lengkap</th><th>Kota Kelahiran</th><th>Age</th></tr>
+        <tr><td rowspan="2">Maysa Azhra Fauziyyah</td><td>Cilacap</td><td>20</td></tr>
+        <tr><td colspan="2">Mahasiswa Data Science - 103132430005</td></tr>
+    </table>
+    <hr>
+
+    <h2>Image HTML</h2>
+    <img src="images/gambar.jpg" width="300" alt="Gambar Praktikum">
+    <hr>
+
+    <h2>Audio HTML</h2>
+    <audio controls>
+        <source src="audio/lagu.mp3" type="audio/mpeg">
+        Browser tidak mendukung audio.
+    </audio>
+    <hr>
+
+    <h2>Video HTML</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/rSTO0VrV38Y"
+        title="Video Praktikum" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <hr>
+
+    <h1>Formulir Pendaftaran Praktikan</h1>
+    <form action="#" method="POST">
+        <div class="form-group">
+            <label for="nama_id">Nama:</label>
+            <input type="text" name="nama_input" id="nama_id" placeholder="Input Nama" value="Praktikan" readonly>
+        </div>
+        <div class="form-group">
+            <label for="uname_id">Username:</label>
+            <input type="text" name="uname_input" id="uname_id" placeholder="Input Username" value="Praktikum" disabled>
+        </div>
+        <div class="form-group">
+            <label for="password_id">Password:</label>
+            <input type="password" name="password_input" id="password_id" placeholder="Input Password">
+        </div>
+        <div class="form-group">
+            <label for="email_id">Email:</label>
+            <input type="email" name="email_input" id="email_id" placeholder="Input Email">
+        </div>
+        <fieldset>
+            <legend>Jenis Kelamin</legend>
+            <div><input type="radio" name="jk_input" id="pria" value="Pria"> <label for="pria">Pria</label></div>
+            <div><input type="radio" name="jk_input" id="wanita" value="Wanita"> <label for="wanita">Wanita</label></div>
+        </fieldset>
+        <fieldset>
+            <legend>Hobi</legend>
+            <div><input type="checkbox" name="hobi_input" id="renang" value="Renang"> <label for="renang">Renang</label></div>
+            <div><input type="checkbox" name="hobi_input" id="bersepeda" value="Bersepeda"> <label for="bersepeda">Bersepeda</label></div>
+            <div><input type="checkbox" name="hobi_input" id="memancing" value="Memancing"> <label for="memancing">Memancing</label></div>
+        </fieldset>
+        <div class="form-group">
+            <label for="jp_id">Jenjang Pendidikan:</label>
+            <select name="jp_input" id="jp_id">
+                <option value="" selected>------Pilih------</option>
+                <option value="D3">Tamat D3</option>
+                <option value="S1">Tamat S1</option>
+                <option value="S2">Tamat S2</option>
+                <option value="S3">Tamat S3</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="kritik_saran">Kritik &amp; Saran:</label>
+            <textarea id="kritik_saran" name="kritik_saran" rows="5"></textarea>
+        </div>
+        <button type="reset" class="btn-cancel">Cancel</button>
+        <button type="submit" class="btn-submit">Submit</button>
+    </form>
+    <hr>
+
+    <h2>Contoh Selector CSS</h2>
+    <p>Ini selector elemen HTML.</p>
+    <p id="para1">Ini selector ID.</p>
+    <p class="center">Ini selector Class.</p>
+    <p class="example">Ini contoh Font Properties.</p>
+    <hr>
+
+    <h2>List of Property</h2>
+    <ol type="1">
+        <li>Indoor
+            <ul type="circle"><li>Sofa</li></ul>
+            <ul type="disc"><li>Tanaman Hias</li></ul>
+            <ul type="square"><li>Lampu Baca</li></ul>
+            <ul type="none"><li>Rak Buku</li></ul>
+        </li>
+        <li>Outdoor
+            <ol type="A"><li>Payung Pantai</li></ol>
+            <ol type="a"><li>Ayunan</li></ol>
+            <ol type="I"><li>Kursi Taman</li></ol>
+            <ol type="i"><li>Lampu Taman</li></ol>
+        </li>
+    </ol>
+
+    <h3>List dengan CSS</h3>
+    <ul class="listsatu"><li>Python</li><li>Java</li><li>SQL</li></ul>
+    <ol class="listdua"><li>HTML</li><li>CSS</li><li>JavaScript</li></ol>
+    <hr>
+
+    <h2>Span dan Div</h2>
+    <div class="section1">
+        <p>Contoh penggunaan <span class="mark">Span dan Div</span> pada HTML.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+/* Warna dasar */
+body { background-color: #eef4fb; color: #243447; font-family: Arial, sans-serif; margin: 20px; }
+
+/* Alignment */
+h1 { text-align: center; }
+h2 { text-align: left; }
+h3 { text-align: right; }
+
+/* Selector elemen, ID, class */
+p { text-align: center; color: #355c7d; }
+#para1 { color: #6c5b9e; font-weight: bold; }
+p.center { color: #2a8c82; }
+
+/* Font properties */
+p.example { font-family: Arial; font-size: 20px; font-style: italic; font-weight: bold; }
+
+/* List properties */
+ul.listsatu { background-color: #d6e6f5; margin: 10px 5px; padding: 15px; list-style-type: lower-alpha; list-style-position: inside; }
+ol.listdua { background-color: #e5def5; padding: 15px; list-style-type: lower-roman; list-style-position: inside; }
+
+/* Span dan div */
+.section1 { background-color: #d6e6f5; padding: 10px 5px; }
+.mark { background-color: #6c5b9e; color: white; font-style: italic; font-weight: bold; padding: 5px 10px; }
+
+/* Tabel */
+table { width: 80%; border-collapse: collapse; background-color: white; }
+th, td { border: 1px solid #9bb8d3; padding: 10px; }
+th { background-color: #b9d3ec; }
+
+/* Form */
+form { background-color: white; border: 1px solid #9bb8d3; border-radius: 10px; padding: 20px; }
+.form-group, fieldset { margin-bottom: 15px; }
+input, select, textarea { padding: 6px; }
+.btn-cancel, .btn-submit { padding: 8px 18px; border: none; border-radius: 5px; }
+.btn-cancel { background-color: #d6e6f5; }
+.btn-submit { background-color: #355c7d; color: white; }
