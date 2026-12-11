@@ -1,0 +1,21 @@
+<%@page import="classes.JDBC"%>
+<%@page contentType="text/html" pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Uji JDBC</title>
+</head>
+<body>
+<%
+    JDBC db = new JDBC();
+    out.print(db.message + "<br />");
+    if (db.isConnected) {
+        db.runQuery("insert into barang (nama) values ('PC')");
+        out.print(db.message + "<br />");
+        db.disconnect();
+        out.print(db.message + "<br />");
+    }
+%>
+</body>
+</html>
